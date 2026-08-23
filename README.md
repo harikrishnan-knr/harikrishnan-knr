@@ -58,7 +58,7 @@ Welcome to my GitHub profile! I'm passionate about building scalable infrastruct
 
 - 💼 LinkedIn: https://linkedin.com/in/hari-krishnan-tech
 - 🌍 Portfolio: https://harikrishnan-knr.github.io/portfolio/
-- 📧 Email: harikrishnanknrofficial@gmail.com
+- 📧 Email: harikrishnanknr07@gmail.com
 
 ---
 
