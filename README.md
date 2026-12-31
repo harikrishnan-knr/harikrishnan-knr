@@ -28,6 +28,7 @@ Welcome to my GitHub profile! I'm passionate about building scalable infrastruct
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![AWS CloudFormation](https://img.shields.io/badge/AWS_CloudFormation-E7157B?style=for-the-badge)
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
 
 ### CI/CD
@@ -38,6 +39,13 @@ Welcome to my GitHub profile! I'm passionate about building scalable infrastruct
 ### Monitoring
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Grafana Loki](https://img.shields.io/badge/Grafana_Loki-F5A800?style=for-the-badge&logo=grafana&logoColor=white)
+![AWS CloudWatch](https://img.shields.io/badge/AWS_CloudWatch-E7157B?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGQ9Ik0xOC41IDE0LjlhMyAzIDAgMCAwLTYuMiAwIDMgMyAwIDAgMCA2LjIgMG0uOCAwYTQgNCAwIDAgMS03LjggMCA0IDQgMCAwIDEgNy44IDBtMy42IDUuOUwyMCAxOGwtLjggMSAzIDIuNnEuNC4zLjkgMGEuNi42IDAgMCAwIDAtMW0tNy41LTEuMmE0LjcgNC43IDAgMSAwIDAtOS4zYy0yLjYgMC00LjcgMi00LjcgNC42czIuMSA0LjcgNC43IDQuN204LjIgMi42cS0uNS41LTEgLjVsLTEtLjQtMy4yLTIuOGE2IDYgMCAwIDEtMyAxYy0zIDAtNS42LTIuNi01LjYtNS42YTUuNSA1LjUgMCAxIDEgMTAuNiAyLjRsMy4xIDIuOHExIDEgLjEgMi4xTTQgNy41VjhhLjQuNCAwIDAgMS0uMy41QzIuNiA4LjkuOSA5LjYuOSAxMmMwIDIgMSAzIDEuOSAzLjVxLjQuMyAxIC4zSDl2LjhIMy44YTMgMyAwIDAgMS0xLjUtLjRBNSA1IDAgMCAxIDAgMTIuMSA0IDQgMCAwIDEgMy4xIDh2LS40YzAtMi40IDEuNi00LjggMy43LTUuN3E0LTEuNSA3IDEuNGE3IDcgMCAwIDEgMS41IDIgMyAzIDAgMCAxIDEuOC0uNmMxLjMgMCAyLjcgMSAzIDMuMSAxLjIuMyAzLjcgMS4zIDMuNyA0LjVxMCAyLTEuMiAzLjFsLS42LS42cTEtMSAxLTIuNWMwLTIuOC0yLjQtMy41LTMuNC0zLjdhLjQuNCAwIDAgMS0uNC0uNWMwLTEuNy0xLjEtMi41LTIuMS0yLjVhMiAyIDAgMCAwLTEuNi44LjQuNCAwIDAgMS0uNyAwcS0uNi0xLjUtMS42LTIuNWE1IDUgMCAwIDAtNi0xLjJBNiA2IDAgMCAwIDQgNy41Ii8%2BPC9zdmc%2B)
+
+### Code Quality, Security & Artifacts
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqubeserver&logoColor=white)
+![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=trivy&logoColor=white)
+![Nexus](https://img.shields.io/badge/Nexus-1B1C30?style=for-the-badge&logo=sonatype&logoColor=white)
 
 ### Programming & Scripting
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
